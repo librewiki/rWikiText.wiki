@@ -1,0 +1,10 @@
+- **[Home](Home)**
+- **[Design](Design-Index)**
+  - [ADR-0001: Parsoid & Document Fidelity](ADR-0001)
+  - [ADR-0002: Versioned C ABI & Callbacks](ADR-0002)
+  - [ADR-0003: CLI Web Preview Server](ADR-0003)
+  - [ADR-0004: TemplateFinder & Renderer](ADR-0004)
+- **[Code Review](Code-Review-Index)**
+  - 2026-11
+    - [CR-20261127-0153](CR-20261127-0153)
+    - [CR-20261125-0311](CR-20261125-0311)
